@@ -1,4 +1,5 @@
-sql/setup.shを実行する
+cd sql
+./setup.shを実行する
 
 cd go/
 
